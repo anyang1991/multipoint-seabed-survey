@@ -4,7 +4,7 @@ type: software
 title: "Multipoint Seabed Survey Mission Planning"
 version: 0.1.1
 doi: "10.5281/zenodo.23852698"
-license: MIT
+license-url: "https://github.com/anyang1991/multipoint-seabed-survey/blob/main/LICENSE"
 date-released: 2026-11-01
 url: "https://github.com/anyang1991/multipoint-seabed-survey"
 authors:

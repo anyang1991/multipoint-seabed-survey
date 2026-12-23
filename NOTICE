@@ -1,7 +1,7 @@
 Multipoint Seabed Survey Mission Planning
 Copyright (c) 2026 Yang An
 
-The MIT license in LICENSE applies to the Python implementation, tests,
+The MITNC-1.0 license in LICENSE applies to the Python implementation, tests,
 examples, experiments, benchmarks and documentation in this repository.
 Original files under legacy/matlab/ are archived as supplied by the authors
 and are excluded from this license grant. Their provenance and checksums are recorded

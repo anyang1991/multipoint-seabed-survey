@@ -17,7 +17,7 @@ def _save(path, data):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(
-        description="Open-source planner accompanying An et al. (2017)"
+        description="AUV survey planner accompanying An et al. (2017)"
     )
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("hardware", help="Report CPU, memory and optional CUDA hardware")

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Adopted [MITNC-1.0](LICENSE) for the Python project. The archived MATLAB files remain excluded.
+
 ## 0.1.1 — 2026-11-01
 
 - Publication-style mission and validation figures, with PNG and editable SVG exports.

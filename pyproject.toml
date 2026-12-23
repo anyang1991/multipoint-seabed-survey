@@ -5,11 +5,11 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "multipoint-seabed-survey"
 version = "0.1.1"
-description = "Open-source Python implementation accompanying An et al., OCEANS 2017: multipoint AUV seabed survey planning"
+description = "Python implementation accompanying An et al., OCEANS 2017: multipoint AUV seabed survey planning"
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{name = "Yang An"}]
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE", "NOTICE"]
 dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7", "psutil>=5.9", "threadpoolctl>=3.1"]
 

@@ -7,7 +7,7 @@
 [English](README.md) · [论文主页](https://anyang.space/publication/2017-auv-path-planning/) · [引用信息](CITATION.cff) · [版本下载](https://github.com/anyang1991/multipoint-seabed-survey/releases)
 
 论文 **Path Planning for Multipoint Seabed Survey Mission Using Autonomous Underwater Vehicle**
-的配套开源程序，作者为 Yang An、Gaofei Xu、Chunhui Xu、Hongyu Zhao、Jian Liu，发表于 OCEANS 2017 - Anchorage。
+的配套 Python 程序，作者为 Yang An、Gaofei Xu、Chunhui Xu、Hongyu Zhao、Jian Liu，发表于 OCEANS 2017 - Anchorage。
 
 该问题要求访问每个调查目标，并让每次 AUV 下潜闭合于所属支撑船锚点，同时满足续航和采样容量约束。
 规划分两阶段：可行域感知 K-means 与贪心删点确定投放回收锚点；蚁群算法规划闭合下潜路径并联合控制航程和下潜次数。
@@ -56,7 +56,7 @@ python -m seabed_planner validate outputs/plan.json
 ## 与原始工作的关系
 
 Python 实现沿用论文的两阶段框架和载具模型，实现细节记录在[方法文档](docs/method.md)。
-原始 MATLAB 源码归档于 [`legacy/`](legacy/README.md)，不包含在 MIT 授权范围内；
+原始 MATLAB 源码归档于 [`legacy/`](legacy/README.md)，不在 MITNC-1.0 授权范围内。
 来源记录和校验和保存在同一目录。`paper-style-100.json` 采用论文仿真设置，并使用新的种子生成 100 点样本；
 `legacy-15.json` 由作者提供的 `legacy/matlab/temp.mat` 转换而来，保留原始数值单位。
 
@@ -115,5 +115,5 @@ python -m experiments.plot_evidence
 
 完整论文 BibTeX 见 [English README](README.md#citation-and-license)，
 机器可读引用见 [CITATION.cff](CITATION.cff)。
-Python 实现、测试、示例、实验、基准和文档采用 [MIT 许可证](LICENSE)；
+Python 实现、测试、示例、实验、基准和文档采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。
 [NOTICE](NOTICE) 说明适用范围和论文署名。问题反馈与贡献方式见 [CONTRIBUTING.md](CONTRIBUTING.md)。

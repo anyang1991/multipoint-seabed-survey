@@ -6,7 +6,7 @@ From survey targets to feasible AUV dive missions.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23852697.svg)](https://doi.org/10.5281/zenodo.23852697)
 [中文说明](README.zh-CN.md) · [Paper](https://anyang.space/publication/2017-auv-path-planning/) · [Citation](CITATION.cff) · [Releases](https://github.com/anyang1991/multipoint-seabed-survey/releases)
 
-Open-source Python software accompanying:
+This Python implementation accompanies the following paper.
 
 > Yang An, Gaofei Xu, Chunhui Xu, Hongyu Zhao, and Jian Liu.
 > **Path Planning for Multipoint Seabed Survey Mission Using Autonomous Underwater Vehicle.**
@@ -68,7 +68,7 @@ distance units. Saved route indices are zero-based. [Datasets and input format](
 
 The Python implementation follows the paper's two-stage framework and vehicle model. It
 records implementation choices in [method documentation](docs/method.md). The original
-MATLAB source remains archived in [`legacy/`](legacy/README.md), outside the MIT grant,
+MATLAB source remains archived in [`legacy/`](legacy/README.md), outside the MITNC-1.0 grant,
 with provenance and checksums recorded there. `paper-style-100.json` uses the paper's
 simulation settings with a new seeded 100-target sample; `legacy-15.json` is converted
 from the authors' `legacy/matlab/temp.mat` and preserves its original numeric units.
@@ -143,6 +143,6 @@ Please cite the accompanying paper:
 }
 ```
 
-The MIT [license](LICENSE) applies to the Python implementation, tests, examples,
+The [MITNC-1.0 license (MIT + NO CLAUDE)](LICENSE) applies to the Python implementation, tests, examples,
 experiments, benchmarks, and documentation. [NOTICE](NOTICE) states the scope and paper
 attribution. Contributions follow [CONTRIBUTING.md](CONTRIBUTING.md).

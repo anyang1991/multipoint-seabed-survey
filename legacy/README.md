@@ -6,7 +6,7 @@ through `temp.mat` and `temp2.mat`. The original instruction document is stored 
 `original-instructions.docx`.
 
 [manifest.json](manifest.json) records the archive hash and each extracted file's SHA-256.
-Original file contents are preserved. The repository's MIT grant covers the Python
+Original file contents are preserved. The repository's MITNC-1.0 grant covers the Python
 implementation and accompanying project materials. License scope is recorded in
 [NOTICE](../NOTICE).
 
